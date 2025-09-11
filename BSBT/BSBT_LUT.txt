@@ -1,4 +1,4 @@
-#$ID AAN_lut.txt.v
+#$ID BSBT_lut.txt.v
 
 #No. Label Name:                         R    G    B    A
 0       Unknown                          0    0    0    0
